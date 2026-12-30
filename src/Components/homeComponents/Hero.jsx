@@ -14,7 +14,7 @@ const Hero = () => {
 
 
       <div>
-        <div className='absolute top-0 flex text-center justify-center items-center flex-col mt-30 text-white '>
+        <div className='absolute top-0 flex text-center justify-center items-center flex-col mt-30 pt-30 text-white '>
           <h1 className=' text-5xl font-bold  '>Plan your trip with Clove Trip</h1>
           <p className='text- w-1/2 mx-auto  mt-10 text-lg'>
             Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, aspernatur quas illo ullam iste aut quod recusandae, facere voluptas distinctio rerum dicta deleniti consectetur totam corrupti sequi animi error eveniet?
