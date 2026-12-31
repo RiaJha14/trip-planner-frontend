@@ -42,24 +42,17 @@ const Features = () => {
           featuresList.map((data, index) => {
 
             return (
-              <div key={index} className='border rounded-lg p-4 border-gray-400 bg-white  '>
+              <div key={index} className='border rounded-lg p-4 border-gray-400 bg-white '>
 
                 <data.icon className='mx-auto h-15 w-15 mt-4 text-purple-700' />
 
                 <h3 className='text-2xl font-semibold mt-4'>{data.heading}</h3>
                 <p className='text-gray-700 my-2'>{data.content}</p>
-
-
-
               </div>
-
             )
           })
-
-
         }
       </div>
-
     </section>
   )
 }
